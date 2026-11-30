@@ -1,0 +1,49 @@
+{
+  "name": "plantain-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for Plantain: generate Nano Banana 2.1 images and short video clips with sound from Claude, Cursor, and other MCP clients.",
+  "mcpName": "com.getplantain/plantain-mcp",
+  "type": "module",
+  "main": "./dist/index.js",
+  "bin": {
+    "plantain-mcp": "./dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc && chmod +x dist/index.js",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "prepublishOnly": "npm test"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "plantain",
+    "image-generation",
+    "video-generation",
+    "nano-banana",
+    "ai-images",
+    "ai-video"
+  ],
+  "author": "Plantain <hello@getplantain.com>",
+  "license": "MIT",
+  "homepage": "https://getplantain.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/getplantain/plantain-mcp.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.8.0"
+  }
+}

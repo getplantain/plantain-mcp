@@ -1,0 +1,34 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.getplantain/plantain-mcp",
+  "description": "Generate Nano Banana 2.1 images (€0.02) and 4–8s video clips with sound (€0.16) via the Plantain API.",
+  "repository": {
+    "url": "https://github.com/getplantain/plantain-mcp",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "plantain-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "PLANTAIN_API_KEY",
+          "description": "Your Plantain API key from https://getplantain.com/signin (new accounts get 5 free credits).",
+          "isRequired": true,
+          "isSecret": true
+        },
+        {
+          "name": "PLANTAIN_API_URL",
+          "description": "Optional custom API base URL (defaults to https://getplantain.com).",
+          "isRequired": false,
+          "isSecret": false
+        }
+      ]
+    }
+  ]
+}
